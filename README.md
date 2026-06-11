@@ -1,17 +1,23 @@
-# Event Management Web App
+# Coffee And Wifi Webapp
 
-A web application built using:
-
-- HTML
-- CSS
-- JavaScript
+A Flask web application for adding and viewing cafes.
 
 ## Features
+- Add cafes
+- View cafes
+- Store data in CSV
+- Bootstrap styling
 
-- Add events
-- Delete events
-- Search events
+## Technologies Used
+- Python
+- Flask
+- Flask-WTF
+- Bootstrap
+- Pandas
 
-## Live Demo
+## Run Locally
 
-website link
+```bash
+pip install -r requirements.txt
+python main.py
+```
